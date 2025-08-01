@@ -30,7 +30,7 @@ export function Navbar() {
             <Link
               href="/"
               aria-label="logo"
-              className=" font-jsmath  flex items-center justify-center space-x-2 text-primary logo-font text-lg"
+              className=" hidden md:flex font-jsmath   items-center justify-center space-x-2 text-primary logo-font text-lg"
             >
               About
             </Link>
@@ -38,12 +38,12 @@ export function Navbar() {
             <Link
               href="/"
               aria-label="logo"
-              className="  flex items-center justify-center space-x-2 text-primary logo-font text-lg "
+              className=" hidden md:flex   items-center justify-center space-x-2 text-primary logo-font text-lg "
             >
               Contact
             </Link>
             {/* Cart Button */}
-            <button className="relative text-gray-500 hover:text-gray-700 transition-colors">
+            <button className=" hidden md:flex  relative text-gray-500 hover:text-gray-700 transition-colors">
               <Cart />
             </button>
 
@@ -52,7 +52,7 @@ export function Navbar() {
             <button
               onClick={() => "/sign-in"}
               aria-label="Login"
-              className="hidden md:block text-sm text-gray-700 hover:text-gray-900 font-normal transition-colors border border-gray-400 rounded-md py-2 px-4 whitespace-nowrap"
+              className=" text-sm text-gray-700 hover:text-gray-900 font-normal transition-colors border border-gray-400 rounded-md py-2 px-4 whitespace-nowrap"
             >
               Sign In
             </button>

@@ -30,7 +30,7 @@ export default function HeroSection() {
                 mass-produced—find something that truly speaks to you.
               </p>
 
-              <div className="bg-white p-1.5 rounded-lg shadow-sm flex items-center max-w-lg mx-auto lg:mx-0 border border-gray-200 focus-within:ring-2 focus-within:ring-[#2D7A6C] transition">
+              {/* <div className="bg-white p-1.5 rounded-lg shadow-sm flex items-center max-w-lg mx-auto lg:mx-0 border border-gray-200 focus-within:ring-2 focus-within:ring-[#2D7A6C] transition">
                 <div className="w-full pl-3">
                   <label htmlFor="email" className="text-xs text-gray-400">
                     Join our newsletter for exclusive offers.
@@ -43,6 +43,26 @@ export default function HeroSection() {
                   />
                 </div>
                 <button className="bg-[#c07e74] text-white px-12 py-3  font-semibold whitespace-nowrap hover:bg-opacity-90 transition-colors flex-shrink-0">
+                  Subscribe
+                </button>
+              </div> */}
+
+              <div className="bg-white p-1.5 rounded-lg shadow-sm flex items-center max-w-lg mx-auto lg:mx-0 border border-gray-200 focus-within:ring-2 focus-within:ring-[#2D7A6C] transition">
+                {/* Input Wrapper */}
+                <div className="w-full pl-3">
+                  <label htmlFor="email" className="text-xs text-gray-400">
+                    Join our newsletter for exclusive offers.
+                  </label>
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="your.email@example.com"
+                    className="w-full bg-transparent text-gray-800 font-medium focus:outline-none placeholder:font-bold placeholder:text-gray-500"
+                  />
+                </div>
+
+                {/* Button with responsive padding */}
+                <button className="bg-[#c07e74] text-white px-6 md:px-12 py-3 font-semibold whitespace-nowrap hover:bg-opacity-90 transition-colors flex-shrink-0 rounded-r-md">
                   Subscribe
                 </button>
               </div>
