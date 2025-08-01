@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 0 0% 9%; /* Almost Black */
+  }
+
+  .dark {
+    --background: 0 0% 3.9%; /* Almost Black for dark mode */
+    --foreground: 0 0% 98%; /* Almost White for dark mode */
+  }
+}
